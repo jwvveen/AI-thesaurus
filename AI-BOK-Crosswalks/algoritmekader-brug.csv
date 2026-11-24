@@ -1,0 +1,171 @@
+ak_id,ak_titel,ak_categorie,ka_urn,template,relation,status
+urn:nl:ak:ver:aia-00,Verboden AI mag niet worden gebruikt,vereiste: governance,urn:aibok:KA10;urn:aibok:KA1,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:ver:aia-01,Personeel en gebruikers zijn voldoende AI-geletterd,vereiste: menselijke-controle;governance,urn:aibok:KA13,Template 9: Artikel 4-bewijsdossier (AI-geletterdheid),equivalent,geverifieerd
+urn:nl:ak:ver:aia-02,Beoordeling als niet 'hoog-risico-AI-systeem' is gedocumenteerd,vereiste: governance;transparantie,urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:ver:aia-03,Hoog-risico-AI-systemen zijn voorzien van een risicobeheersysteem,vereiste: governance,urn:aibok:KA9,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:ver:aia-04,Hoog-risico-AI-systemen vormen geen risico voor kwetsbare groepen zoals kinderen,vereiste: fundamentele-rechten;bias-en-non-discriminatie,urn:aibok:KA11;urn:aibok:KA9,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:ver:aia-05,Datasets voor hoog-risico-AI-systemen voldoen aan kwaliteitscriteria,vereiste: data,urn:aibok:KA5,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:aia-06,Hoog-risico-AI-systemen zijn voorzien van voldoende technische documentatie,vereiste: transparantie,urn:aibok:KA10;urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:aia-07,Hoog-risico-AI-systemen loggen automatisch bepaalde gegevens,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:ver:aia-08,Hoog-risico-AI-systemen zijn op een transparante manier ontwikkeld en ontworpen,vereiste: transparantie,urn:aibok:KA7;urn:aibok:KA10,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:aia-09,Hoog-risico-AI-systemen staan onder menselijk toezicht,vereiste: menselijke-controle,urn:aibok:KA1;urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:ver:aia-10,"Hoog-risico-AI-systemen zijn voldoende nauwkeurig, robuust en cyberveilig",vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA6;urn:aibok:KA9,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:aia-11,Hoog-risico-AI-systemen zijn voorzien van een kwaliteitsbeheersysteem,vereiste: governance,urn:aibok:KA10;urn:aibok:KA1,,deels,geverifieerd
+urn:nl:ak:ver:aia-12,Documentatie over hoog-risico-AI-systemen wordt 10 jaar bewaard door de aanbieder,vereiste: transparantie;technische-robuustheid-en-veiligheid,urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:ver:aia-13,Logs van hoog-risico-AI-systemen worden zes maanden bewaard door de aanbieder,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA8;urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:ver:aia-14,Hoog-risico-AI-systemen worden pas geleverd of gebruikt na een conformiteitsbeoordelingsprocedure,vereiste: governance,urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:ver:aia-15,Hoog-risico-AI-systemen zijn voorzien van een EU-conformiteitsverklaring,vereiste: governance,urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-16,Hoog-risico-AI-systemen zijn voorzien van een CE-markering,vereiste: transparantie,urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-17,Hoog-risico-AI-systemen zijn geregistreerd in de EU-databank,vereiste: transparantie,urn:aibok:KA10,Template 2: AI-systeemregistratie,deels,geverifieerd
+urn:nl:ak:ver:aia-18,"Als een hoog-risico-AI-systeem niet voldoet aan de AI-verordening, grijpt de aanbieder in",vereiste: menselijke-controle;technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA10,Template 11: Melding ernstig incident (art. 73),ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-19,Hoog-risico-AI-systemen voldoen aan de toegankelijkheidseisen,vereiste: menselijke-controle;technische-robuustheid-en-veiligheid,urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:ver:aia-20,Hoog-risico-AI-systemen worden gebruikt volgens de gebruiksaanwijzing,vereiste: governance,urn:aibok:KA8;urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:ver:aia-21,Menselijk toezicht van hoog-risico-AI-systemen wordt uitgevoerd door mensen met voldoende kennis en mogelijkheden,vereiste: governance;menselijke-controle,urn:aibok:KA13;urn:aibok:KA1,Template 9: Artikel 4-bewijsdossier (AI-geletterdheid),deels,geverifieerd
+urn:nl:ak:ver:aia-22,De werking van hoog-risico-AI-systemen wordt gemonitord,vereiste: menselijke-controle,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:ver:aia-23,Logs voor hoog-risico-AI-systemen worden bewaard door de gebruiksverantwoordelijke,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:ver:aia-24,Werknemers weten dat hun organisatie een hoog-risico AI-systeem gebruikt,vereiste: transparantie,urn:aibok:KA10;urn:aibok:KA13,,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-25,Gebruiksverantwoordelijken controleren de registratie van het hoog-risico AI-systeem in de EU-databank,vereiste: transparantie;governance,urn:aibok:KA10,Template 2: AI-systeemregistratie,deels,geverifieerd
+urn:nl:ak:ver:aia-26,"Mensen over wie besluiten worden genomen door een hoog-risico-AI-systemen, krijgen op verzoek informatie over deze besluiten",vereiste: governance;fundamentele-rechten;transparantie,urn:aibok:KA7;urn:aibok:KA11,,deels,geverifieerd
+urn:nl:ak:ver:aia-27,Hoog-risico-AI-systemen voor publieke taken worden beoordeeld op gevolgen voor grondrechten,vereiste: fundamentele-rechten,urn:aibok:KA11;urn:aibok:KA9,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",equivalent,geverifieerd
+urn:nl:ak:ver:aia-28,"AI-systemen worden zo ontworpen en gebruikt, dat mensen begrijpen wanneer zij met een AI-systeem communiceren en welke content gemaakt is door een AI-systeem",vereiste: transparantie,urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:ver:aia-29,AI-modellen voor algemene doeleinden zijn voorzien van voldoende technische documentatie en informatie,vereiste: transparantie,urn:aibok:KA6;urn:aibok:KA10,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:ver:aia-30,Aanbieders van AI-modellen voor algemene doeleinden met een systeemrisico treffen extra maatregelen,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA6,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-31,"Als AI-modellen voor algemene doeleinden met systeemrisico’s ernstige incidenten veroorzaken, wordt dit gedocumenteerd en gerapporteerd",vereiste: governance;transparantie,urn:aibok:KA8;urn:aibok:KA10,Template 11: Melding ernstig incident (art. 73),deels,geverifieerd
+urn:nl:ak:ver:aia-32,AI-modellen voor algemene doeleinden met systeemrisico’s zijn voldoende beveiligd tegen cyberaanvallen,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA3,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-34,Hoog-risico-AI-systemen zijn voorzien van een monitoringsysteem,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:ver:aia-35,Ernstige incidenten door hoog-risico-AI-systemen worden gemeld aan de toezichthouder,vereiste: governance,urn:aibok:KA8;urn:aibok:KA10,Template 11: Melding ernstig incident (art. 73),equivalent,geverifieerd
+urn:nl:ak:ver:aia-36,Klokkenluiders kunnen veilig melden dat een organisatie zich niet houdt aan de AI-verordening,vereiste: governance;menselijke-controle,urn:aibok:KA1;urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-37,Aanbieders van AI-systemen kunnen een klacht indienen over de aanbieder van hun AI-model,vereiste: fundamentele-rechten,urn:aibok:KA10,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:ver:aia-38,Hoog-risico-AI-systemen zijn getest,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:aia-39,Er is beleid opgesteld ter naleving van auteursrechten en naburige rechten door aanbieders van AI-modellen voor algemene doeleinden,vereiste: transparantie,urn:aibok:KA10;urn:aibok:KA5,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:ver:arc-01,"Informatie over algoritmes wordt in goede, geordende en toegankelijke staat gebracht, bewaard en vernietigd wanneer nodig",vereiste: transparantie;data,urn:aibok:KA10;urn:aibok:KA4,,deels,geverifieerd
+urn:nl:ak:ver:aut-01,Auteursrechten zijn beschermd,vereiste: data,urn:aibok:KA5;urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:ver:avg-01,Persoonsgegevens worden op een rechtmatige manier verwerkt,vereiste: privacy-en-gegevensbescherming,urn:aibok:KA5;urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:ver:avg-02,Persoonsgegevens worden zo kort mogelijk bewaard,vereiste: privacy-en-gegevensbescherming,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:ver:avg-03,Persoonsgegevens worden zo min mogelijk verwerkt,vereiste: privacy-en-gegevensbescherming,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:ver:avg-04,Persoonsgegevens en andere data verwerken gebeurt proportioneel en subsidiair,vereiste: fundamentele-rechten;privacy-en-gegevensbescherming,urn:aibok:KA11;urn:aibok:KA5,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:ver:avg-05,Persoonsgegevens zijn juist en actueel,vereiste: privacy-en-gegevensbescherming,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:ver:avg-06,Organisaties kunnen bewijzen dat zij persoonsgegevens op de juiste manier verwerken,vereiste: governance;privacy-en-gegevensbescherming,urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:ver:avg-07,Organisaties zijn transparant over het verwerken van persoonsgegevens,vereiste: privacy-en-gegevensbescherming;transparantie,urn:aibok:KA10;urn:aibok:KA7,,ondersteunt,geverifieerd
+urn:nl:ak:ver:avg-08,Gevoelige persoonsgegevens worden alleen gebruikt als hiervoor een wettelijke uitzondering geldt,vereiste: privacy-en-gegevensbescherming;bias-en-non-discriminatie,urn:aibok:KA5;urn:aibok:KA11,,deels,geverifieerd
+urn:nl:ak:ver:avg-09,Betrokkenen kunnen een beroep doen op hun privacyrechten,vereiste: privacy-en-gegevensbescherming;data,urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:ver:avg-10,Besluiten met rechtsgevolgen of aanmerkelijke effecten zijn niet volledig geautomatiseerd,vereiste: privacy-en-gegevensbescherming;menselijke-controle,urn:aibok:KA1;urn:aibok:KA7,Template 8: Mandaatrecord,deels,geverifieerd
+urn:nl:ak:ver:avg-11,Ontwerp en standaardinstellingen (defaults) zijn zo gunstig mogelijk voor de privacy van betrokkenen,vereiste: privacy-en-gegevensbescherming,urn:aibok:KA3;urn:aibok:KA5,,ondersteunt,geverifieerd
+urn:nl:ak:ver:avg-12,Data zoals persoonsgegevens zijn voldoende beveiligd tegen ongelukken en cyberaanvallen,vereiste: privacy-en-gegevensbescherming;technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA3,,ondersteunt,geverifieerd
+urn:nl:ak:ver:avg-13,"Een gegevensbeschermingseffectbeoordeling (DPIA) is verplicht, indien een verwerking van persoonsgegevens waarschijnlijk een hoog risico inhoudt voor de rechten en vrijheden van natuurlijke personen",vereiste: privacy-en-gegevensbescherming,urn:aibok:KA9;urn:aibok:KA10,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:ver:awb-01,Organisaties die algoritmes gebruiken voor publieke taken nemen besluiten zorgvuldig,vereiste: fundamentele-rechten;menselijke-controle,urn:aibok:KA11;urn:aibok:KA1,,deels,geverifieerd
+urn:nl:ak:ver:awb-02,Organisaties kunnen duidelijk uitleggen waarom en hoe algoritmes leiden tot een besluit,vereiste: transparantie,urn:aibok:KA7;urn:aibok:KA11,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:ver:bio-01,Computersystemen zijn voldoende beveiligd tegen ongelukken en cyberaanvallen,vereiste: technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA3,,ondersteunt,geverifieerd
+urn:nl:ak:ver:bzk-01,Impactvolle algoritmes en hoog-risico-AI-systemen staan in het Nederlandse Algoritmeregister,vereiste: transparantie,urn:aibok:KA10,Template 2: AI-systeemregistratie,equivalent,geverifieerd
+urn:nl:ak:ver:dat-01,Databanken worden alleen gebruikt met toestemming van de databank-producent,vereiste: data,urn:aibok:KA5,,ondersteunt,geverifieerd
+urn:nl:ak:ver:grw-01,Algoritmes schenden geen grondrechten of mensenrechten,vereiste: fundamentele-rechten,urn:aibok:KA11,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:ver:grw-02,Algoritmes discrimineren niet,vereiste: bias-en-non-discriminatie,urn:aibok:KA11;urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:ver:woo-01,Iedereen kan openbare informatie over algoritmes vinden of aanvragen,vereiste: transparantie,urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:org-00,Inventariseer de algoritmes die binnen jouw organisatie worden gebruikt en houd dit overzicht actueel,maatregel: governance;transparantie,urn:aibok:KA2;urn:aibok:KA1,Template 2: AI-systeemregistratie; Template 5: Shadow AI Inventarisatie,equivalent,geverifieerd
+urn:nl:ak:mtr:org-01,Bepaal of er genoeg experts beschikbaar zijn,maatregel: governance,urn:aibok:KA13;urn:aibok:KA2,,deels,geverifieerd
+urn:nl:ak:mtr:org-02,Stel beleid op voor een verantwoorde inzet van algoritmes binnen de organisatie,maatregel: governance;transparantie,urn:aibok:KA1,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:org-03,Maak een plan voor het omgaan met risico’s,maatregel: governance,urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:org-04,"Zorg voor politiek-bestuurlijk bewustzijn, betrokkenheid, en verantwoordelijkheid",maatregel: governance;transparantie,urn:aibok:KA1,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:org-05,Sluit algoritmegovernance aan op bestaande governancestructuren binnen de organisatie,maatregel: governance,urn:aibok:KA1,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:org-06,Gebruik een algoritme volwassenheidsmodel om te weten waar de organisatie staat,maatregel: governance,urn:aibok:KA1;urn:aibok:KA2,Template 4: AI Volwassenheidsassessment (Quick Scan),equivalent,geverifieerd
+urn:nl:ak:mtr:org-07,Richt een algoritmegovernance in op basis van het Three Lines-model,maatregel: governance,urn:aibok:KA1;urn:aibok:KA10,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:org-08,Richt vaste beslismomenten en controlepunten in in de algoritmelevenscyclus,maatregel: governance,urn:aibok:KA4;urn:aibok:KA1,,equivalent,geverifieerd
+urn:nl:ak:mtr:org-09,Richt algoritmegovernance in op basis van de risicoclassificatie van algoritmes,maatregel: governance,urn:aibok:KA1;urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:org-10,Taken en verantwoordelijkheden zijn toebedeeld in de algoritmegovernance,maatregel: governance,urn:aibok:KA1,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:org-11,Maak afspraken over het beheer van gebruikers,maatregel: technische-robuustheid-en-veiligheid;governance,urn:aibok:KA8;urn:aibok:KA3,Template 7: Agentbevoegdheidsregister-vermelding,ondersteunt,geverifieerd
+urn:nl:ak:mtr:org-12,Controleer en verbeter regelmatig de kwaliteit van het algoritme,maatregel: governance;menselijke-controle,urn:aibok:KA6;urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:org-13,Maak afspraken over het beheer van wachtwoorden,maatregel: technische-robuustheid-en-veiligheid;governance,urn:aibok:KA8;urn:aibok:KA3,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:org-14,Maak afspraken over het wijzigen van de code,maatregel: technische-robuustheid-en-veiligheid;governance,urn:aibok:KA8,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:org-15,Stel een protocol vast voor de situatie dat er (een vermoeden van) discriminatie door een algoritme is geconstateerd en pas dit wanneer nodig toe,maatregel: bias-en-non-discriminatie,urn:aibok:KA11;urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:org-16,Zorg voor bewustwording en voldoende opleidingen over de risico's en kansen van algoritmes en AI,maatregel: governance,urn:aibok:KA13,Template 9: Artikel 4-bewijsdossier (AI-geletterdheid),deels,geverifieerd
+urn:nl:ak:mtr:pba-01,Beschrijf het probleem dat het algoritme moet oplossen,maatregel: governance;transparantie,urn:aibok:KA2,,deels,geverifieerd
+urn:nl:ak:mtr:pba-02,Beschrijf het doel van het algoritme,maatregel: governance;transparantie,urn:aibok:KA2,Template 2: AI-systeemregistratie,deels,geverifieerd
+urn:nl:ak:mtr:pba-03,Beschrijf waarom een algoritme het probleem moet oplossen,maatregel: governance;menselijke-controle,urn:aibok:KA2,,deels,geverifieerd
+urn:nl:ak:mtr:pba-04,Overleg regelmatig met belanghebbenden,maatregel: governance;fundamentele-rechten,urn:aibok:KA11;urn:aibok:KA2,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:pba-05,Beschrijf de wettelijke grondslag voor de inzet van het algoritme,maatregel: governance;transparantie,urn:aibok:KA10,Template 2: AI-systeemregistratie,deels,geverifieerd
+urn:nl:ak:mtr:pba-06,Stel een multidisciplinair team samen bij het ontwikkelen of inkopen van algoritmes,maatregel: publieke-inkoop,urn:aibok:KA2;urn:aibok:KA13,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-01,Beschrijf de rollen en verantwoordelijkheden voor het ontwikkelen en gebruiken van algoritmes,maatregel: governance,urn:aibok:KA1,Template 1: AI Governance Charter (1 pagina),deels,geverifieerd
+urn:nl:ak:mtr:owp-02,"Voer voorafgaand aan een project een data beschikbaarheid, kwaliteit- en toegankelijkheidsanalayse uit",maatregel: publieke-inkoop;data,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:owp-03,Beschrijf voor welk doel het algoritme persoonsgegevens gebruikt en waarom dit mag,maatregel: privacy-en-gegevensbescherming,urn:aibok:KA5;urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:mtr:owp-04,Beschrijf welke techniek gebruikt wordt voor de beoogde toepassing,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA3,Template 2: AI-systeemregistratie,deels,geverifieerd
+urn:nl:ak:mtr:owp-05,Stel vast in welke risicogroep het algoritme valt en bepaal vervolgens welke vereisten van toepassing zijn.,maatregel: publieke-inkoop;governance,urn:aibok:KA9;urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:mtr:owp-06,Leg vast wat de impact van het algoritme is als het niet werkt zoals beoogd,maatregel: technische-robuustheid-en-veiligheid;fundamentele-rechten,urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:owp-07,Inventariseer welke grondrechten het algoritme kan schenden en maak een belangenafweging,maatregel: fundamentele-rechten,urn:aibok:KA11,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:mtr:owp-08,Maak een lijst van de meest kwetsbare groepen en bescherm hen extra,maatregel: fundamentele-rechten,urn:aibok:KA11;urn:aibok:KA9,"Template 10: Grondrechteneffectbeoordeling (FRIA, art. 27)",deels,geverifieerd
+urn:nl:ak:mtr:owp-09,Bepaal welke documenten voor hoe lang gearchiveerd moeten worden,maatregel: transparantie,urn:aibok:KA10,,deels,geverifieerd
+urn:nl:ak:mtr:owp-10,Maak een Project Startarchitectuur (PSA) voor de ontwikkeling of inkoop van algoritmes,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA3,,deels,geverifieerd
+urn:nl:ak:mtr:owp-11,Beschrijf welke data gebruikt wordt voor de beoogde toepassing,maatregel: data,urn:aibok:KA5,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:owp-12,Koop duurzaam algoritmes in,maatregel: publieke-inkoop;duurzaamheid,urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-13,Ontwerp algoritmes zo eenvoudig mogelijk,maatregel: duurzaamheid,urn:aibok:KA3,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-14,Maak het opstellen van een verwerkersovereenkomst onderdeel van de aanbesteding als persoonsgegevens worden verwerkt,maatregel: publieke-inkoop;privacy-en-gegevensbescherming,urn:aibok:KA10;urn:aibok:KA5,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-15,Bespreek de vereisten die gelden voor een verantwoorde inzet van algoritmes met aanbieders,maatregel: publieke-inkoop,urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-16,Maak vereisten voor algoritmes onderdeel van algemene inkoopvoorwaarden en de contractovereenkomst,maatregel: publieke-inkoop;transparantie,urn:aibok:KA2;urn:aibok:KA10,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-17,Maak het leveren van bewijs voor het voldoen aan de vereisten voor algoritmes onderdeel van de beoordeling van een inschrijving,maatregel: publieke-inkoop,urn:aibok:KA2;urn:aibok:KA10,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-18,Laat aanbieder(s) bewijs leveren dat de door hen ontwikkelde algoritmes geen inbreuk maken op de auteursrechten van derden met de trainingsdata en de output,maatregel: publieke-inkoop;data,urn:aibok:KA10;urn:aibok:KA5,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-19,Aansprakelijkheidsvoorwaarden van een aanbieder worden beoordeeld in de aanbesteding,maatregel: publieke-inkoop,urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-20,Maak vereisten onderdeel van (sub)gunningscriteria bij een aanbesteding,maatregel: publieke-inkoop,urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-21,Creëer ruimte om met een aanbieder samen te gaan werken om specifieke vereisten te realiseren,maatregel: publieke-inkoop,urn:aibok:KA2,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-22,Vul technische documentatie van aanbieder aan met relevante informatie vanuit de gebruiksverantwoordelijke,maatregel: publieke-inkoop;transparantie,urn:aibok:KA10;urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:owp-23,Neem het kunnen uitvoeren van een audit over de vereiste op in contractvoorwaarden en de contractovereenkomst,maatregel: publieke-inkoop,urn:aibok:KA10,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-24,Bepaal in een aanbesteding of algoritmes van een aanbieder bepalende invloed hebben in een besluit richting personen,maatregel: publieke-inkoop;transparantie,urn:aibok:KA2;urn:aibok:KA1,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-25,Laat de aanbieder aangeven welke mate van opleiding en ondersteuning bij de implementatie nodig is om de beoogde algoritmes verantwoord te gebruiken,maatregel: publieke-inkoop,urn:aibok:KA13,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-26,Voer een risico-analyse met de aanbieder uit op het gebied van informatiebeveiliging bij een uitbestedingstraject,maatregel: technische-robuustheid-en-veiligheid;publieke-inkoop,urn:aibok:KA9,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-27,Maak vereisten onderdeel van het programma van eisen bij een aanbesteding,maatregel: publieke-inkoop,urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-28,Maak vereisten voor algoritmes onderdeel van de Service Level Agreement,maatregel: publieke-inkoop,urn:aibok:KA8;urn:aibok:KA2,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-29,Maak (contractuele) afspraken over data en artefacten met een aanbieder,maatregel: publieke-inkoop,urn:aibok:KA2;urn:aibok:KA5,Template 12: Leveranciers- en GPAI-due diligence,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owp-30,Stel vast welke betrokkenen geïnformeerd moeten worden en welke informatie zij nodig hebben,maatregel: transparantie,urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:mtr:owp-31,"Pas vastgestelde interne beleidskaders toe en maak aantoonbaar dat deze zijn nageleefd bij het ontwikkelen, inkopen en gebruiken van algoritmes",maatregel: governance;transparantie,urn:aibok:KA10;urn:aibok:KA1,,deels,geverifieerd
+urn:nl:ak:mtr:owp-32,Pas uitlegbaarheidstechnieken toe en evalueer en valideer deze,maatregel: transparantie,urn:aibok:KA6;urn:aibok:KA7,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:owp-33,Identificeer en implementeer technische interventies die robuustheid vergroten,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA6;urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:owp-34,Voorkom kwetsbaarheden die geïntroduceerd worden in de supply-chain van het algoritme,maatregel: publieke-inkoop;data;technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA3,Template 12: Leveranciers- en GPAI-due diligence,deels,geverifieerd
+urn:nl:ak:mtr:owp-35,Maak gebruik van een algoritme dat bronvermelding kan genereren bij de output,maatregel: transparantie;publieke-inkoop,urn:aibok:KA12,,deels,geverifieerd
+urn:nl:ak:mtr:owp-36,Bepaal of een algoritme moet worden ontwikkeld of ingekocht,maatregel: publieke-inkoop,urn:aibok:KA2,,deels,geverifieerd
+urn:nl:ak:mtr:dat-01,Controleer de datakwaliteit,maatregel: data,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:dat-02,Toets en analyseer of de inputvariabelen of risicoindicatoren geschikt zijn voor het beoogde algoritme,maatregel: data;bias-en-non-discriminatie;privacy-en-gegevensbescherming,urn:aibok:KA5;urn:aibok:KA11,,deels,geverifieerd
+urn:nl:ak:mtr:dat-03,Geef data zoals persoonsgegevens een bewaartermijn met een vernietigingsprocedure,maatregel: technische-robuustheid-en-veiligheid;privacy-en-gegevensbescherming,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:dat-04,"Bescherm persoonsgegevens door data te anonimiseren, pseudonimiseren of te aggregeren",maatregel: privacy-en-gegevensbescherming,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:dat-05,Controleer de auteursrechten van eigen data,maatregel: data,urn:aibok:KA5,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:dat-06,Gebruik duurzame datacenters,maatregel: duurzaamheid,urn:aibok:KA8,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:dat-07,"Gebruik bij machine learning technieken gescheiden train-, test- en validatiedata en houd rekening met underfitting en overfitting",maatregel: data;technische-robuustheid-en-veiligheid;bias-en-non-discriminatie,urn:aibok:KA6;urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:dat-08,Zorg dat je controle of eigenaarschap hebt over de data,maatregel: data;publieke-inkoop,urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:dat-09,Beperk de omvang van datasets voor energie-efficiëntie,maatregel: data;duurzaamheid,urn:aibok:KA5,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:dat-10,Controleer de data op manipulatie en ongewenste afhankelijkheden,maatregel: data;technische-robuustheid-en-veiligheid,urn:aibok:KA5;urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:dat-11,Controleer de input van gebruikers op misleiding,maatregel: data;technische-robuustheid-en-veiligheid,urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:dat-12,"Maak waardevolle data vindbaar, toegankelijk, interoperabel en herbruikbaar (FAIR) binnen en buiten de eigen organisatie",maatregel: data,urn:aibok:KA5,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owk-01,Ontwerp en ontwikkel het algoritme volgens de principes van ‘security by design’,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA3;urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:owk-02,Maak een noodplan voor het stoppen van het algoritme,maatregel: governance;menselijke-controle;technische-robuustheid-en-veiligheid,urn:aibok:KA8;urn:aibok:KA1,,deels,geverifieerd
+urn:nl:ak:mtr:owk-03,Analyseer de privacy-risico’s en neem maatregelen om deze risico’s laag te houden,maatregel: privacy-en-gegevensbescherming,urn:aibok:KA9;urn:aibok:KA5,,deels,geverifieerd
+urn:nl:ak:mtr:owk-04,Maak logbestanden waarin staat wie wanneer toegang had tot de data en de code,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:owk-05,Kies energiezuinige programmeermethoden,maatregel: duurzaamheid,urn:aibok:KA3,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owk-06,Optimaliseer AI-trainingsprocessen voor energie-efficiëntie,maatregel: duurzaamheid,urn:aibok:KA6,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:owk-07,Zorg voor reproduceerbaarheid van de uitkomsten,maatregel: technische-robuustheid-en-veiligheid;transparantie,urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:mtr:owk-08,Bepaal welke feedbackloops van invloed zijn op het algoritme,maatregel: technische-robuustheid-en-veiligheid;bias-en-non-discriminatie,urn:aibok:KA6;urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:owk-09,Ontwerp en train het algoritme om bestand te zijn tegen (cyber)aanvallen,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:mtr:owk-10,Zorg dat (gevoelige) informatie niet kan lekken op basis van de output van het algoritme,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA9;urn:aibok:KA3,,deels,geverifieerd
+urn:nl:ak:mtr:owk-11,Documenteer en beargumenteer de keuze voor gebruikte modellen en parameters,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:owk-12,Gebruik een passende licentie bij publicatie of gebruik van (open) data,maatregel: data,urn:aibok:KA5;urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:ver-01,Controleer regelmatig of het algoritme werkt zoals het bedoeld is,maatregel: technische-robuustheid-en-veiligheid;bias-en-non-discriminatie,urn:aibok:KA6;urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:ver-02,Evalueer de nauwkeurigheid van het algoritme,maatregel: technische-robuustheid-en-veiligheid;bias-en-non-discriminatie,urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:ver-03,Toets het algoritme op bias en voer een rechtvaardigingstoets uit,maatregel: bias-en-non-discriminatie,urn:aibok:KA11;urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:mtr:ver-04,Zorg voor een representatieve testomgeving,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA6,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:ver-05,Controleer regelmatig of het algoritme voldoet aan alle wetten en regels en het eigen beleid,maatregel: governance;transparantie,urn:aibok:KA10,Template 3: EU AI Act Compliance Checklist,deels,geverifieerd
+urn:nl:ak:mtr:ver-06,Evalueer de betrouwbaarheid van het algoritme,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA6,Template 6: Model card,deels,geverifieerd
+urn:nl:ak:mtr:imp-01,Stel een werkinstructie op voor gebruikers,maatregel: menselijke-controle;transparantie;governance,urn:aibok:KA13;urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:mtr:imp-02,Doe aselecte steekproeven om algoritmes met 'risicogestuurde selectie’ te controleren,maatregel: bias-en-non-discriminatie;technische-robuustheid-en-veiligheid,urn:aibok:KA6;urn:aibok:KA11,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:imp-03,Richt bij besluitvorming betekenisvolle menselijke tussenkomst in,maatregel: menselijke-controle;governance,urn:aibok:KA1;urn:aibok:KA7,Template 8: Mandaatrecord,deels,geverifieerd
+urn:nl:ak:mtr:imp-04,Publiceer impactvolle algoritmes en hoog-risico AI-systemen in het Algoritmeregister,maatregel: transparantie,urn:aibok:KA10,Template 2: AI-systeemregistratie,equivalent,geverifieerd
+urn:nl:ak:mtr:imp-05,Vermeld het gebruik van persoonsgegevens in een privacyverklaring,maatregel: privacy-en-gegevensbescherming;transparantie,urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:imp-06,"Richt een proces in zodat burgers of andere belanghebbenden een klacht, bezwaar of beroep kunnen indienen over het gebruik van het algoritme en monitor dit proces",maatregel: governance,urn:aibok:KA11;urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:imp-07,Vermeld het gebruik van persoonsgegevens in het verwerkingsregister,maatregel: transparantie;privacy-en-gegevensbescherming,urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:imp-08,Maak een openbaar besluit over de inzet van het algoritme,maatregel: governance;transparantie,urn:aibok:KA1;urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:imp-09,Neem technische interventies op in de gebruikersinterface om verkeerd gebruik te voorkomen,maatregel: technische-robuustheid-en-veiligheid;menselijke-controle,urn:aibok:KA7,,deels,geverifieerd
+urn:nl:ak:mtr:imp-10,Spreek af hoe de organisatie omgaat met privacy-verzoeken,maatregel: privacy-en-gegevensbescherming;governance;data,urn:aibok:KA10,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:mon-01,Maak back-ups van algoritmes,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:mon-02,Beveilig de software,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA8;urn:aibok:KA9,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:mon-03,Maak een noodplan voor beveiligingsincidenten,maatregel: technische-robuustheid-en-veiligheid;governance,urn:aibok:KA8,Template 11: Melding ernstig incident (art. 73),deels,geverifieerd
+urn:nl:ak:mtr:mon-04,Maak een evaluatieplan voor tijdens het gebruik van het algoritme,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA8;urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:mtr:mon-05,Monitor regelmatig op veranderingen in de data. Bij veranderingen evalueer je de prestaties en output van het algoritme.,maatregel: data;technische-robuustheid-en-veiligheid,urn:aibok:KA8;urn:aibok:KA6,,deels,geverifieerd
+urn:nl:ak:mtr:mon-06,"Meten, monitoren en rapporteren van milieu-impact van algoritmes",maatregel: duurzaamheid,urn:aibok:KA8,,ondersteunt,geverifieerd
+urn:nl:ak:mtr:mon-07,Stel een plan op voor continue monitoring,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA8,,deels,geverifieerd
+urn:nl:ak:mtr:mon-08,Controleer regelmatig of een algoritme voldoende weerbaar is tegen bekende aanvallen,maatregel: technische-robuustheid-en-veiligheid,urn:aibok:KA9,,deels,geverifieerd
+urn:nl:ak:mtr:uit-01,Bij uitfaseren en doorontwikkeling wordt correct omgegaan met data en modelinformatie,maatregel: technische-robuustheid-en-veiligheid;privacy-en-gegevensbescherming;transparantie,urn:aibok:KA4,,deels,geverifieerd

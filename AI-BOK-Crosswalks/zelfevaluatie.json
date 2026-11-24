@@ -1,0 +1,1922 @@
+{
+  "metadata": {
+    "titel": "AI-BOK zelfevaluatie volwassenheid (B-099)",
+    "versie": "concept voor AI-BOK v1.6",
+    "datum": "2026-11-24",
+    "licentie": "CC BY 4.0 (AI-BOK, Jan Willem van Veen)",
+    "bron": "ai-bok-module3-integratie.md §3.4.1-§3.4.5, §3.4.7, §3.4.9",
+    "kennisgebieden": {
+      "urn:aibok:KA1": {
+        "nl": "AI Governance",
+        "en": "AI Governance"
+      },
+      "urn:aibok:KA2": {
+        "nl": "AI Strategie & Portfoliomanagement",
+        "en": "AI Strategy & Portfolio Management"
+      },
+      "urn:aibok:KA3": {
+        "nl": "AI Architectuur",
+        "en": "AI Architecture"
+      },
+      "urn:aibok:KA4": {
+        "nl": "AI Lifecycle Management",
+        "en": "AI Lifecycle Management"
+      },
+      "urn:aibok:KA5": {
+        "nl": "Data & Semantiek voor AI",
+        "en": "Data & Semantics for AI"
+      },
+      "urn:aibok:KA6": {
+        "nl": "Modelmanagement",
+        "en": "Model Management"
+      },
+      "urn:aibok:KA7": {
+        "nl": "AI Interactie & Gebruikerservaring",
+        "en": "AI Interaction & UX"
+      },
+      "urn:aibok:KA8": {
+        "nl": "AI Operations (AIOps/MLOps/LLMOps)",
+        "en": "AI Operations"
+      },
+      "urn:aibok:KA9": {
+        "nl": "AI Risicomanagement & Veiligheid",
+        "en": "AI Risk Management & Safety"
+      },
+      "urn:aibok:KA10": {
+        "nl": "AI Compliance & Audit",
+        "en": "AI Compliance & Audit"
+      },
+      "urn:aibok:KA11": {
+        "nl": "AI Ethiek & Verantwoord AI",
+        "en": "AI Ethics & Responsible AI"
+      },
+      "urn:aibok:KA12": {
+        "nl": "AI Kennis- & Contextmanagement",
+        "en": "AI Knowledge & Context Management"
+      },
+      "urn:aibok:KA13": {
+        "nl": "AI-Geletterdheid & Capability Development",
+        "en": "AI Literacy & Capability Development"
+      }
+    },
+    "niveaus": {
+      "urn:aibok:L1": {
+        "nl": "Initieel",
+        "en": "Initial"
+      },
+      "urn:aibok:L2": {
+        "nl": "Herhaalbaar",
+        "en": "Repeatable"
+      },
+      "urn:aibok:L3": {
+        "nl": "Gedefinieerd",
+        "en": "Defined"
+      },
+      "urn:aibok:L4": {
+        "nl": "Beheerst",
+        "en": "Managed"
+      },
+      "urn:aibok:L5": {
+        "nl": "Geoptimaliseerd",
+        "en": "Optimised"
+      }
+    },
+    "bewijssoorten": {
+      "D": "Documenten",
+      "M": "Metrieken",
+      "L": "Logs",
+      "-": "geen rubricitem; vraag volgt uit indicator (§3.4.7) of niveaubeschrijving (§3.4.1)"
+    },
+    "polariteit": {
+      "positief": "ja telt mee voor het niveau",
+      "l1_kenmerk": "ja bevestigt een kenmerk van niveau 1 (Initieel); diagnostisch, de rubric vraagt op L1 geen bewijs"
+    },
+    "scoringsregel_kennisgebied": "Een kennisgebied staat op niveau N (N>=2) als alle positieve vragen van L2 tot en met LN met ja zijn beantwoord en het genoemde bewijs actueel is volgens de staleness-defaults. Anders staat het op het hoogste niveau waarvoor dat geldt, met L1 als ondergrens. Vanaf L3 vraagt een claim bewijs van opzet (D) en werking (M of L) voor elke kerncontrol. Afleiding samensteller uit §3.4.9.",
+    "aggregatieregel": {
+      "nl": "De organisatiebrede volwassenheid is het minimum over alle KG's, tenzij een expliciete onderbouwing een toegestane asymmetrie documenteert. Geen opwaartse middeling.",
+      "en": "Organisation-wide maturity is the minimum across all knowledge areas, unless an explicit justification documents a permitted asymmetry. No upward averaging.",
+      "formule": "organisatieniveau = min(niveau(KA1..KA13)); volgens §3.4.6 daarnaast begrensd door het laagste dimensieniveau",
+      "bron": "Module 3 §3.4.9 (aggregatieregel) en §3.4.6 (scoringsmethode)"
+    },
+    "staleness_defaults": {
+      "Beleid / standaard": "12 maanden",
+      "Procedure / runbook": "6 maanden of wijzigingsgedreven",
+      "Register": "30 dagen",
+      "Besluitrecord": "n.v.t. (momentopname)",
+      "Assessment": "12 maanden of wijzigingsgedreven",
+      "Telemetrie": "30 dagen aan data aanwezig",
+      "Steekproef": "Getrokken binnen 3 maanden",
+      "Audit hook": "Live",
+      "bron": "Module 3 §3.4.9 (4)"
+    },
+    "inter_assessor": "Twee assessoren per KG boven L3; bij verschil peer review, geen rekenkundig gemiddelde (§3.4.9 (3)).",
+    "beperking": "Zelfevaluatie geeft een richting, geen score die als bewijs telt (§3.4.6). Voor een auditklare claim geldt de bewijsrubric met artefactreferentie, actualiteitscontrole en toereikendheidsoordeel per bewijsitem.",
+    "aantal_vragen": 164
+  },
+  "vragen": [
+    {
+      "id": "Q-KA1-L1-1",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreken een formeel AI-beleid en een aangewezen AI-verantwoordelijke op directieniveau?",
+      "question_en": "Are a formal AI policy and a designated board-level AI owner missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA1-L1-2",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Nemen individuele managers besluiten over AI ad hoc?",
+      "question_en": "Do individual managers take AI decisions ad hoc?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA1-L2-1",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een concept van het AI Governance Charter?",
+      "question_en": "Is there a draft AI Governance Charter?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Beleid: AI Governance Charter (concept)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L2-2",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een CAIO benoemd en is de EU AI Act-classificatie uitgevoerd voor de bestaande systemen?",
+      "question_en": "Has a CAIO been appointed and has the EU AI Act classification been done for existing systems?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA1-L3-1",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Is het AI Governance Charter goedgekeurd en is er een AI-inventaris?",
+      "question_en": "Is the AI Governance Charter approved and is there an AI inventory?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Beleid: AI Governance Charter (goedgekeurd); Register: AI-inventaris",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L3-2",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u welk percentage van de AI-systemen geregistreerd is?",
+      "question_en": "Do you measure the percentage of AI systems that are registered?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Dekkings-% van geregistreerde AI-systemen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L3-3",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Houdt de AI Board een besluitlog bij waaruit een steekproef te trekken is?",
+      "question_en": "Does the AI Board keep a decision log that can be sampled?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Besluitlog van de AI Board (steekproef)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L4-1",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er besluitrecords voor alle materiële AI-wijzigingen en is er een agentbevoegdheidsregister?",
+      "question_en": "Are there decision records for all material AI changes and is there an agent authority register?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Besluitrecords voor alle materiële AI-wijzigingen; agentbevoegdheidsregister",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L4-2",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de doorlooptijd tot besluit in percentielen en het percentage teruggedraaide besluiten?",
+      "question_en": "Do you measure time-to-decision percentiles and the rate of reversed decisions?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Percentielen van doorlooptijd tot besluit; percentage teruggedraaide besluiten",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L4-3",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is de volledige besluitlog van AI Board en Risk Committee bevraagbaar?",
+      "question_en": "Is the full decision log of the AI Board and Risk Committee queryable?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Volledige besluitlog van AI Board / Risk Committee; bevraagbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L5-1",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Voert u jaarlijks een self-assessment uit ten opzichte van de strategie?",
+      "question_en": "Do you run an annual self-assessment against the strategy?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Jaarlijkse self-assessment ten opzichte van de strategie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L5-2",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Stuurt u op governance-KPI's die aan uitkomsten gekoppeld zijn, zoals incidenten per geregistreerd systeem?",
+      "question_en": "Do you steer on outcome-linked governance KPIs, such as incidents per registered system?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Uitkomstgekoppelde governance-KPI's",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA1-L5-3",
+      "ka_urn": "urn:aibok:KA1",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Legt u bij incidenttoewijzing het verband tussen de sporen van het cognitievlak, het controlevlak en het datavlak?",
+      "question_en": "When assigning incidents, do you correlate traces across the cognition, control and data planes?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Cross-plane-correlatie (cognition/control/data) bij incidenttoewijzing",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L1-1",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontstaan AI-initiatieven spontaan, zonder gedeelde aanpak?",
+      "question_en": "Do AI initiatives arise spontaneously, without a shared approach?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA2-L1-2",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ziet het management AI als technologisch experiment en niet als strategische capaciteit?",
+      "question_en": "Does management see AI as a technology experiment rather than a strategic capability?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA2-L2-1",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een strategiepresentatie over AI?",
+      "question_en": "Is there an AI strategy presentation?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Strategiepresentatie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L2-2",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is een AI-strategie geformuleerd, zijn er eerste business cases en zijn kwartaalreviews gepland?",
+      "question_en": "Has an AI strategy been formulated, are there first business cases and are quarterly reviews scheduled?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA2-L3-1",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een goedgekeurde AI-strategie en een portfolioregister?",
+      "question_en": "Are there an approved AI strategy and a portfolio register?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurde AI-strategie; portfolioregister",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L3-2",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u in welke mate het portfolio de strategiethema's dekt?",
+      "question_en": "Do you measure how well the portfolio covers the strategic themes?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Portfoliodekking van strategiethema's",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L3-3",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden portfolioreviews genotuleerd?",
+      "question_en": "Are minutes kept of portfolio reviews?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Notulen van portfolioreviews",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L4-1",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is er per portfolio-item een investeringsthese?",
+      "question_en": "Is there an investment thesis for each portfolio item?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Investeringsthese per portfolio-item",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L4-2",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Houdt u de waarderealisatie en het uitfaseringspercentage bij?",
+      "question_en": "Do you track value realisation and the retirement rate?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Bijhouden van waarderealisatie; uitfaseringspercentage",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L4-3",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden fasepoortbesluiten gelogd?",
+      "question_en": "Are phase-gate decisions logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Fasepoortbesluiten gelogd",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L5-1",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Zijn er scenarioplannen voor het AI-portfolio?",
+      "question_en": "Are there scenario plans for the AI portfolio?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Scenarioplannen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L5-2",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u de gezondheid van het portfolio voorspellend?",
+      "question_en": "Do you measure portfolio health predictively?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Predictieve portfoliogezondheid",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA2-L5-3",
+      "ka_urn": "urn:aibok:KA2",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Logt u afhankelijkheden tussen portfolio's?",
+      "question_en": "Do you log cross-portfolio dependencies?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van cross-portfolio-afhankelijkheden",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L1-1",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Kiest elk initiatief eigen tools en platforms, zonder gestandaardiseerde AI-infrastructuur?",
+      "question_en": "Does each initiative pick its own tools and platforms, without standard AI infrastructure?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA3-L2-1",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er concept-architectuurprincipes voor AI?",
+      "question_en": "Are there draft AI architecture principles?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Concept architectuurprincipes",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L2-2",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is referentiearchitectuur v1 opgesteld en is het cognitievlak gepositioneerd?",
+      "question_en": "Has reference architecture v1 been drafted and has the cognition plane been positioned?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA3-L3-1",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn de AI-architectuurprincipes en de referentiearchitectuur met cognitievlak goedgekeurd en is er een schema voor het agentbevoegdheidsregister?",
+      "question_en": "Are the AI architecture principles and the reference architecture including the cognition plane approved and is there a schema for the agent authority register?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurde AI-architectuurprincipes; referentiearchitectuur (incl. cognitievlak); schema van het agentbevoegdheidsregister",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L3-2",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u welk percentage van de nieuwe systemen een ADR heeft?",
+      "question_en": "Do you measure the percentage of new systems with an ADR?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "% nieuwe systemen met ADR",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L3-3",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Is er een ADR-repository?",
+      "question_en": "Is there an ADR repository?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "ADR-repository",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L4-1",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er een patronenbibliotheek voor het cognitievlak en een operationeel agentbevoegdheidsregister?",
+      "question_en": "Are there a cognition-plane pattern library and an operational agent authority register?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Patronenbibliotheek voor het cognitievlak; agentbevoegdheidsregister (operationeel)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L4-2",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de naleving van ADR's bij review en het hergebruik van patronen?",
+      "question_en": "Do you measure ADR compliance at review and pattern reuse?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "ADR-naleving bij review; hergebruikspercentage van patronen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L4-3",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Logt u mandaatverleningen en beleidsraadplegingen, zodat een steekproef mogelijk is?",
+      "question_en": "Do you log mandate grants and policy consultations so they can be sampled?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van mandaatverleningen; log van beleidsraadplegingen (steekproef)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L5-1",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Voedt architectuurtelemetrie de strategie?",
+      "question_en": "Does architecture telemetry feed the strategy?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Architectuurtelemetrie die de strategie voedt",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L5-2",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u het cumulatieve mandaatrisico?",
+      "question_en": "Do you measure cumulative mandate risk?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Metriek voor cumulatief mandaatrisico",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA3-L5-3",
+      "ka_urn": "urn:aibok:KA3",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is de volledige log van beleidsraadplegingen bevraagbaar en ondertekend?",
+      "question_en": "Is the full policy consultation log queryable and signed?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Volledige log van beleidsraadplegingen bevraagbaar; ondertekend",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L1-1",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Volgt elk project een eigen aanpak, zonder quality gates of formeel deploymentproces?",
+      "question_en": "Does each project follow its own approach, without quality gates or a formal deployment process?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA4-L2-1",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn de levenscyclusfasen gedefinieerd?",
+      "question_en": "Are the lifecycle phases defined?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Levenscyclusfasen gedefinieerd",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L2-2",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er een basislevenscyclus met quality gates en een registratie van experimenten?",
+      "question_en": "Are there a basic lifecycle with quality gates and an experiment registry?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA4-L3-1",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn de levenscyclusfasen met gates en gatecriteria gedocumenteerd?",
+      "question_en": "Are the lifecycle phases with gates and gate criteria documented?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Levenscyclusfasen met gates gedocumenteerd; gatecriteria",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L3-2",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u het slagingspercentage bij de gates?",
+      "question_en": "Do you measure the gate pass rate?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Slagingspercentage bij gates",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L3-3",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden gatebesluiten gelogd?",
+      "question_en": "Are gate decisions logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Gatebesluiten gelogd",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L4-1",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Kunt u aantonen dat het levenscyclusproces geautomatiseerd is?",
+      "question_en": "Can you show that the lifecycle process is automated?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Bewijs van procesautomatisering",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L4-2",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de doorlooptijd per fase en het defectpercentage bij gates?",
+      "question_en": "Do you measure lead time per phase and the defect rate at gates?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Doorlooptijd per fase; defectpercentage bij gates",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L4-3",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is er per systeem een levenscyclushistorie?",
+      "question_en": "Is there a lifecycle history for each system?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Levenscyclushistorie per systeem",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L5-1",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Zijn er patronen voor continuous delivery van AI?",
+      "question_en": "Are there continuous delivery patterns for AI?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Continuous delivery voor AI-patronen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L5-2",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Volgt u trends over de versies van de levenscyclus?",
+      "question_en": "Do you track trends across lifecycle versions?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Trend over levenscyclusversies",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA4-L5-3",
+      "ka_urn": "urn:aibok:KA4",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er per systeem een trace die met de levenscyclus meegeversioneerd wordt?",
+      "question_en": "Is there a lifecycle-versioned trace for each system?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Levenscyclusgeversioneerde trace per systeem",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L1-1",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Werkt elk AI-project met een eigen aanpak voor data, zonder gedeelde afspraken?",
+      "question_en": "Does each AI project handle data in its own way, without shared agreements?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA5-L2-1",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een databronbeleid?",
+      "question_en": "Is there a data source policy?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Databronbeleid",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L2-2",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er basiscontroles op datakwaliteit en een eerste begrippenkader voor een prioritair domein?",
+      "question_en": "Are there basic data quality checks and a first concept framework for a priority domain?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA5-L3-1",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een databeleid, een kennisbronnenregister en een herkomststandaard?",
+      "question_en": "Are there a data policy, a knowledge source register and a provenance standard?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Databeleid; kennisbronnenregister; herkomststandaard",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L3-2",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u de brondekking en de volledigheid van herkomstgegevens?",
+      "question_en": "Do you measure source coverage and provenance completeness?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Brondekkings-%; volledigheid van herkomst",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L3-3",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Logt u de versies van datasets?",
+      "question_en": "Do you log dataset versions?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van datasetversies",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L4-1",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn semantische standaarden in gebruik?",
+      "question_en": "Are semantic standards in use?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Semantische standaarden in gebruik",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L4-2",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de volledigheid van de lineage en de stabiliteit van de vocabulaire?",
+      "question_en": "Do you measure lineage completeness and vocabulary stability?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Lineage-volledigheid %; vocabulairestabiliteit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L4-3",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is de lineage van bron tot besluit bevraagbaar?",
+      "question_en": "Is source-to-decision lineage queryable?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Bron-tot-besluit-lineage bevraagbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L5-1",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Gebruikt u gefedereerde semantiek of semantiek die met de sector gedeeld wordt?",
+      "question_en": "Do you use federated or sector-shared semantics?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Gefedereerde / sectorcollectieve semantiek",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L5-2",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u lineage over organisatiegrenzen heen?",
+      "question_en": "Do you measure lineage across organisations?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Cross-organisatie-lineagemetrieken",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA5-L5-3",
+      "ka_urn": "urn:aibok:KA5",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er end-to-end-lineage die ook retrievals door agents omvat?",
+      "question_en": "Is there end-to-end lineage that includes agent retrievals?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "End-to-end-lineage inclusief agent-retrievals",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L1-1",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Gaan modellen zonder validatie naar productie?",
+      "question_en": "Do models go to production without validation?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA6-L1-2",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreekt een model registry?",
+      "question_en": "Is a model registry missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA6-L2-1",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een sjabloon voor modeldocumentatie?",
+      "question_en": "Is there a model documentation template?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Sjabloon voor modeldocumentatie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L2-2",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er een operationele model registry en model cards voor productiemodellen?",
+      "question_en": "Are there an operational model registry and model cards for production models?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA6-L3-1",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er model cards voor alle productiemodellen en een modelregister?",
+      "question_en": "Are there model cards for all production models and a model register?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Model cards voor alle productiemodellen; modelregister",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L3-2",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u hoe volledig de model cards zijn?",
+      "question_en": "Do you measure model card completeness?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Volledigheids-% van model cards",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L3-3",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Is er een log van modelversies?",
+      "question_en": "Is there a model version log?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Modelversielog",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L4-1",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is er een standaard voor de evaluatiemethodiek?",
+      "question_en": "Is there a standard for evaluation methodology?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Standaard voor evaluatiemethodiek",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L4-2",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u per versie kwaliteit, fairness en robuustheid?",
+      "question_en": "Do you measure quality, fairness and robustness per version?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Kwaliteits-, fairness- en robuustheidsmetrieken per versie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L4-3",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden continue evaluaties en driftalerts gelogd?",
+      "question_en": "Are continuous evaluations and drift alerts logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van continue evaluatie; driftalerts",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L5-1",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een methodiek voor vergelijkende benchmarks?",
+      "question_en": "Is there a comparative benchmarking methodology?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Methodiek voor vergelijkende benchmarks",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L5-2",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u signalen die degradatie van modellen voorspellen?",
+      "question_en": "Do you measure signals that predict model degradation?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Predictieve degradatiesignalen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA6-L5-3",
+      "ka_urn": "urn:aibok:KA6",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Zijn regressieverschillen tussen versies bevraagbaar?",
+      "question_en": "Are regression diffs between versions queryable?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Regressiediffs tussen versies bevraagbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L1-1",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreekt een proces om fouten van een AI-toepassing richting gebruikers op te pakken, zoals hallucinaties?",
+      "question_en": "Is there no process to handle user-facing errors of an AI application, such as hallucinations?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1 (typisch gedrag)"
+    },
+    {
+      "id": "Q-KA7-L2-1",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er UX-richtlijnen voor AI-interfaces?",
+      "question_en": "Are there UX guidelines for AI interfaces?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "UX-richtlijnen voor AI-interfaces",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L2-2",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er basisstandaarden voor prompts en is WCAG AA-conformiteit geregeld?",
+      "question_en": "Are there basic prompt standards and is WCAG AA conformance in place?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA7-L3-1",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn de UX-richtlijnen goedgekeurd en zijn er standaarden voor kenbaarheid?",
+      "question_en": "Are the UX guidelines approved and are there disclosure standards?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurde richtlijnen; kenbaarheidsstandaarden",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L3-2",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u in welk deel van de interacties kenbaar is dat AI wordt gebruikt?",
+      "question_en": "Do you measure in what share of interactions AI use is disclosed?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Aanwezigheids-% van kenbaarheid",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L3-3",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden interacties gelogd in een privacybeschermende steekproef?",
+      "question_en": "Are interactions logged in a privacy-preserving sample?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Interactielogs (steekproef, privacybeschermend)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L4-1",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er patronen voor het tonen van gekalibreerde onzekerheid?",
+      "question_en": "Are there patterns for showing calibrated uncertainty?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Patronen voor gekalibreerde onzekerheid",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L4-2",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de nauwkeurigheid zoals gebruikers die ervaren en het slagingspercentage van escalaties?",
+      "question_en": "Do you measure user-perceived accuracy and the escalation success rate?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Door gebruikers ervaren nauwkeurigheid; slagingspercentage van escalaties",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L4-3",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden escalaties gelogd?",
+      "question_en": "Are escalation events logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van escalatiegebeurtenissen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L5-1",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Zijn er adaptieve UX-patronen?",
+      "question_en": "Are there adaptive UX patterns?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Adaptieve UX-patronen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L5-2",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u het vertrouwen van gebruikers op de lange termijn?",
+      "question_en": "Do you measure long-term user trust?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Langetermijnmetriek voor gebruikersvertrouwen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA7-L5-3",
+      "ka_urn": "urn:aibok:KA7",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Worden UX-experimenten gelogd?",
+      "question_en": "Are UX experiments logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van UX-experimenten",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L1-1",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreekt monitoring van AI-systemen in productie?",
+      "question_en": "Is monitoring of AI systems in production missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA8-L1-2",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreekt een formeel deploymentproces?",
+      "question_en": "Is a formal deployment process missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA8-L2-1",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er eerste runbooks voor de operatie?",
+      "question_en": "Are there initial operations runbooks?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Ops-runbooks (initieel)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L2-2",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er basismonitoring en wordt handmatig gedeployed volgens een protocol?",
+      "question_en": "Is there basic monitoring and is manual deployment done according to a protocol?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA8-L3-1",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn de runbooks goedgekeurd en is er een monitoringstandaard?",
+      "question_en": "Are the runbooks approved and is there a monitoring standard?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurde runbooks; monitoringstandaard",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L3-2",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u uptime en de p95-latentie van inferentie?",
+      "question_en": "Do you measure uptime and p95 inference latency?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Uptime; inferentielatentie p95",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L3-3",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Is er per systeem een operationele log?",
+      "question_en": "Is there an operations log per system?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Ops-log per systeem",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L4-1",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er een procedure voor driftrespons en playbooks voor incidenten?",
+      "question_en": "Are there a drift response procedure and incident playbooks?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Driftresponsprocedure; incidentplaybooks",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L4-2",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u hoe vaak drift optreedt en wat de MTTR is?",
+      "question_en": "Do you measure drift incidence and MTTR?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Driftincidentie; MTTR",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L4-3",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden drifttelemetrie en alerts gelogd?",
+      "question_en": "Are drift telemetry and alerts logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Drifttelemetrie; alertlog",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L5-1",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Zijn er patronen voor self-healing?",
+      "question_en": "Are there self-healing patterns?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Self-healing-patronen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L5-2",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u signalen die operationele problemen voorspellen?",
+      "question_en": "Do you measure predictive operations signals?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Predictieve ops-signalen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA8-L5-3",
+      "ka_urn": "urn:aibok:KA8",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een operationele trace over de vlakken heen?",
+      "question_en": "Is there a cross-plane operations trace?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Cross-plane-ops-trace",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L1-1",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Worden er geen risicoassessments uitgevoerd?",
+      "question_en": "Are no risk assessments carried out?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA9-L1-2",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Is het bewustzijn van AI-risico's bij het management beperkt?",
+      "question_en": "Is management awareness of AI risks limited?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA9-L2-1",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een risicotaxonomie?",
+      "question_en": "Is there a risk taxonomy?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Risicotaxonomie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L2-2",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is de EU AI Act-classificatie uitgevoerd voor alle systemen en is er een basisrisicoregister?",
+      "question_en": "Has the EU AI Act classification been done for all systems and is there a basic risk register?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA9-L3-1",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een risicobeleid, een risicoregister, een sjabloon voor IAMA of impactassessment en een bibliotheek van beheersmaatregelen?",
+      "question_en": "Are there a risk policy, a risk register, an IAMA or impact assessment template and a library of risk controls?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Risicobeleid; risicoregister; IAMA/impactassessment-sjabloon; bibliotheek van risicobeheersmaatregelen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L3-2",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u de risicodekking en de actualiteit van assessments?",
+      "question_en": "Do you measure risk coverage and assessment currency?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Risicodekkings-%; actualiteit van assessments",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L3-3",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden risicobesluiten gelogd?",
+      "question_en": "Are risk decisions logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Risicobesluiten gelogd",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L4-1",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Past u de faalmoduscatalogus toe en is er een red-team-kit?",
+      "question_en": "Do you apply the failure mode catalogue and is there a red-team kit?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Faalmoduscatalogus toegepast (§3.6.7); red-team-kit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L4-2",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de gemiddelde tijd tot mitigatie en de effectiviteit van beheersmaatregelen?",
+      "question_en": "Do you measure mean time to mitigation and control effectiveness?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Gemiddelde tijd tot mitigatie; effectiviteit van beheersmaatregelen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L4-3",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden incidenten en near-misses gelogd?",
+      "question_en": "Are incidents and near misses logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Incidentlog; near-miss-log",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L5-1",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een patroon voor continuous assurance?",
+      "question_en": "Is there a continuous assurance pattern?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Continuous-assurance-patroon",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L5-2",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Gebruikt u voorspellende risico-indicatoren?",
+      "question_en": "Do you use predictive risk indicators?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Predictieve risico-indicatoren",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA9-L5-3",
+      "ka_urn": "urn:aibok:KA9",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een ondertekende correlatie van sporen over de vlakken heen?",
+      "question_en": "Is there a signed cross-plane correlation of traces?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Cross-plane-correlatie; ondertekend",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L1-1",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Zijn de verplichtingen uit de EU AI Act niet in beeld?",
+      "question_en": "Are the EU AI Act obligations not in view?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA10-L1-2",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Is gebruik van shadow AI onzichtbaar?",
+      "question_en": "Is shadow AI use invisible?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA10-L2-1",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een compliance-inventaris?",
+      "question_en": "Is there a compliance inventory?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Compliance-inventaris",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L2-2",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is het algoritmeregister ingevuld en zijn er DPIA's voor hoogrisicosystemen?",
+      "question_en": "Is the algorithm register filled in and are there DPIAs for high-risk systems?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA10-L3-1",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een goedgekeurd complianceregister, een regelgevingstraceerbaarheidsmatrix en een auditplan?",
+      "question_en": "Are there an approved compliance register, a regulatory traceability matrix and an audit plan?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurd complianceregister; regelgevingstraceerbaarheidsmatrix; auditplan",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L3-2",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u de compliancedekking en de actualiteit van de matrix?",
+      "question_en": "Do you measure compliance coverage and matrix currency?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Compliancedekkings-%; actualiteit van de matrix",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L3-3",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden auditbevindingen gelogd?",
+      "question_en": "Are audit findings logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van auditbevindingen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L4-1",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er een Artikel 4-bewijsdossier en playbooks voor incidentmelding?",
+      "question_en": "Are there an Article 4 evidence file and incident reporting playbooks?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Artikel 4-bewijsdossier; playbooks voor incidentmelding",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L4-2",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u het sluitingspercentage van auditbevindingen en de tijdigheid van meldingen?",
+      "question_en": "Do you measure audit finding closure rate and reporting timeliness?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Sluitingspercentage van auditbevindingen; tijdigheid van meldingen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L4-3",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is er een bevraagbare log van compliance-events?",
+      "question_en": "Is there a queryable compliance event log?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Compliance-eventlog; bevraagbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L5-1",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Borgt u compliance continu via policy-as-code?",
+      "question_en": "Do you assure compliance continuously through policy-as-code?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Continue compliance via policy-as-code",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L5-2",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u het slagingspercentage bij externe audits?",
+      "question_en": "Do you measure the external audit pass rate?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Slagingspercentage bij externe audits",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA10-L5-3",
+      "ka_urn": "urn:aibok:KA10",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een volledige en onveranderbare audit-trail?",
+      "question_en": "Is there a complete and immutable audit trail?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Volledige audit-trail; onveranderbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L1-1",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Wordt AI ingezet zonder risicoclassificatie of formeel eigenaarschap?",
+      "question_en": "Is AI deployed without risk classification or formal ownership?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1 (typisch gedrag)"
+    },
+    {
+      "id": "Q-KA11-L2-1",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een verklaring van ethische principes?",
+      "question_en": "Is there a statement of ethical principles?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Verklaring van ethische principes",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L2-2",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een ethiekcommissie ingericht en zijn de eerste bias audits uitgevoerd?",
+      "question_en": "Has an ethics committee been set up and have the first bias audits been done?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA11-L3-1",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een goedgekeurd ethiekbeleid, een sjabloon voor ethische toetsing en waar nodig een FRIA-sjabloon?",
+      "question_en": "Are there an approved ethics policy, an ethics review template and, where applicable, a FRIA template?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurd ethiekbeleid; sjabloon voor ethische toetsing; FRIA-sjabloon waar van toepassing",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L3-2",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u welk deel van de AI-systemen ethisch getoetst is?",
+      "question_en": "Do you measure what share of AI systems has had an ethics review?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Dekkings-% van ethische toetsingen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L3-3",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden ethische besluiten gelogd?",
+      "question_en": "Are ethics decisions logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Ethische besluiten gelogd",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L4-1",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Werkt de ethiekcommissie volgens een vastgesteld charter?",
+      "question_en": "Does the ethics committee work under an established charter?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Charter van de ethiekcommissie operationeel",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L4-2",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de doorlooptijd tot toetsing en de stabiliteit van besluiten?",
+      "question_en": "Do you measure time to review and decision stability?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Doorlooptijd tot toetsing; besluitstabiliteit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L4-3",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is de log van ethische besluiten bevraagbaar?",
+      "question_en": "Is the ethics decision log queryable?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Log van ethische besluiten bevraagbaar",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L5-1",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Laat u de ethische aanpak extern valideren?",
+      "question_en": "Do you have the ethics approach validated externally?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Externe ethische validatie",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L5-2",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u uitkomsten, zoals de trend in disparate impact?",
+      "question_en": "Do you measure outcomes, such as the trend in disparate impact?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Uitkomstmetrieken (bijv. trend in disparate impact)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA11-L5-3",
+      "ka_urn": "urn:aibok:KA11",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een feedbackloop die alle stakeholders verbindt?",
+      "question_en": "Is there a feedback loop across stakeholders?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Feedbackloop over stakeholders heen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L1-1",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreken centrale kennisbronnen voor AI?",
+      "question_en": "Are central knowledge sources for AI missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA12-L1-2",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Is kennis persoonsgebonden?",
+      "question_en": "Is knowledge tied to individuals?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA12-L2-1",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een concept van het kennisbronnenbeleid?",
+      "question_en": "Is there a draft knowledge source policy?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Kennisbronnenbeleid (concept)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L2-2",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn vertrouwde bronnen geïdentificeerd en geclassificeerd en is er een RAG-pipeline voor de kernbronnen?",
+      "question_en": "Have trusted sources been identified and classified and is there a RAG pipeline for core sources?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA12-L3-1",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er een goedgekeurd kennisbronnenbeleid, een kennisbronnenregister en vocabulairestandaarden?",
+      "question_en": "Are there an approved knowledge source policy, a knowledge source register and vocabulary standards?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurd beleid; kennisbronnenregister; vocabulairestandaarden",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L3-2",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u de verdeling van bronvertrouwen en de dekking van de vocabulaire?",
+      "question_en": "Do you measure the distribution of source trust and vocabulary coverage?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Verdeling van bronvertrouwen; vocabulairedekking",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L3-3",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden retrievals gelogd, zodat een steekproef mogelijk is?",
+      "question_en": "Are retrievals logged so they can be sampled?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Retrieval-log (steekproef)",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L4-1",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is de herkomststandaard live?",
+      "question_en": "Is the provenance standard live?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Herkomststandaard live",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L4-2",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u de volledigheid en de actualiteit van herkomstgegevens?",
+      "question_en": "Do you measure provenance completeness and currency?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Volledigheid van herkomst; actualiteit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L4-3",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Is er een end-to-end-trace van retrieval tot antwoord?",
+      "question_en": "Is there an end-to-end trace from retrieval to answer?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "End-to-end-trace van retrieval tot antwoord",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L5-1",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Deelt u kennis gefedereerd met andere organisaties?",
+      "question_en": "Do you share knowledge in a federated way with other organisations?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Kennisfederatie over organisaties heen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L5-2",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Meet u de semantische stabiliteit?",
+      "question_en": "Do you measure semantic stability?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Metrieken voor semantische stabiliteit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA12-L5-3",
+      "ka_urn": "urn:aibok:KA12",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Is er een gefedereerde retrieval-log?",
+      "question_en": "Is there a federated retrieval log?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Gefedereerde retrieval-log",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L1-1",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Ontbreekt AI-specifieke competentieontwikkeling?",
+      "question_en": "Is AI-specific competence development missing?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA13-L1-2",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L1",
+      "vraag_nl": "Wordt AI-werk naast de reguliere taken gedaan, zonder benoemde AI-rollen?",
+      "question_en": "Is AI work done alongside regular tasks, without defined AI roles?",
+      "polariteit": "l1_kenmerk",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.1"
+    },
+    {
+      "id": "Q-KA13-L2-1",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Zijn er competentieprofielen voor kernrollen en een basiscurriculum?",
+      "question_en": "Are there competence profiles for core roles and a baseline curriculum?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Competentieprofielen voor kernrollen; basiscurriculum",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L2-2",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L2",
+      "vraag_nl": "Is er een centraal geletterdheidsregister?",
+      "question_en": "Is there a central literacy register?",
+      "polariteit": "positief",
+      "bewijs": "-",
+      "bewijs_item_nl": "",
+      "bron": "Module 3 §3.4.7"
+    },
+    {
+      "id": "Q-KA13-L3-1",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Zijn er goedgekeurde profielen per rolgroep, een geletterdheidsregister en een Artikel 4-bewijsdossier?",
+      "question_en": "Are there approved profiles per role group, a literacy register and an Article 4 evidence file?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Goedgekeurde profielen per rolgroep; geletterdheidsregister; Artikel 4-bewijsdossier",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L3-2",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Meet u de dekking en de naleving van de refresh-afspraken?",
+      "question_en": "Do you measure coverage and refresh compliance?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Dekkings-%; refresh-naleving %",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L3-3",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L3",
+      "vraag_nl": "Worden voltooiingen gelogd?",
+      "question_en": "Are completions logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Voltooiingslog",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L4-1",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Zijn er een methodiek om effectiviteit te meten en een drill-kit?",
+      "question_en": "Are there an effectiveness measurement method and a drill kit?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Methodiek voor effectiviteitsmeting; drill-kit",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L4-2",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Meet u assessmentscores, de effectiviteit van supervisie en incidenten die aan geletterdheid toe te schrijven zijn?",
+      "question_en": "Do you measure assessment scores, supervision effectiveness and literacy-attributable incidents?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Assessmentscores; supervisie-effectiviteit; aan geletterdheid toegeschreven incidenten",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L4-3",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L4",
+      "vraag_nl": "Worden drill-uitkomsten en supervisiegebeurtenissen gelogd?",
+      "question_en": "Are drill outcomes and supervision events logged?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Drill-uitkomsten; log van supervisiegebeurtenissen",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L5-1",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Plant u refresh voorspellend op basis van portfolio- en incidentgegevens?",
+      "question_en": "Do you plan refresh predictively based on portfolio and incident data?",
+      "polariteit": "positief",
+      "bewijs": "D",
+      "bewijs_item_nl": "Predictieve refresh op basis van portfolio + incidenten",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L5-2",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Volgt u de trend van incidenten die aan geletterdheid toe te schrijven zijn en is er een geletterdheidssignaal op bestuursniveau?",
+      "question_en": "Do you track the trend of literacy-attributable incidents and is there a board-level literacy signal?",
+      "polariteit": "positief",
+      "bewijs": "M",
+      "bewijs_item_nl": "Trend van aan geletterdheid toe te schrijven incidenten; geletterdheidssignaal op bestuursniveau",
+      "bron": "Module 3 §3.4.9"
+    },
+    {
+      "id": "Q-KA13-L5-3",
+      "ka_urn": "urn:aibok:KA13",
+      "level_urn": "urn:aibok:L5",
+      "vraag_nl": "Leidt informatie over geletterdheid aantoonbaar tot ontwerpwijzigingen in KG3 en KG7?",
+      "question_en": "Does literacy information demonstrably feed design changes in KA3 and KA7?",
+      "polariteit": "positief",
+      "bewijs": "L",
+      "bewijs_item_nl": "Cross-feed: geletterdheid ↔ ontwerpwijzigingen in KG3/KG7",
+      "bron": "Module 3 §3.4.9"
+    }
+  ]
+}

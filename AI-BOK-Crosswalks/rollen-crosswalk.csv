@@ -1,0 +1,44 @@
+role_urn,role_name_nl,cwa_profile_nr,cwa_profile_name,iapp_category,sfia_codes,relation,status
+urn:aibok:R1,Chief AI Officer (CAIO),4.2,Chief AI Officer (CAIO),Executive: strategic and domain leaders,ITSP;GOVN,equivalent,bron_boek
+urn:aibok:R2,AI Portfoliomanager,4.4,AI Manager (alternatieve titel AI Portfolio Manager),Governance,POMG;BENM,equivalent,bron_boek
+urn:aibok:R3,AI Ethiek-adviseur,3.6,Responsible AI Officer,Ethics,AIDE,equivalent,bron_boek
+urn:aibok:R4,AI Product Owner,4.5,AI Product Manager (alternatieve titel AI Product Owner),Product,PROD;REQM,equivalent,bron_boek
+urn:aibok:R5,AI Architect,2.1,AI Architect,Technical,STPL;ARCH;SUST,equivalent,bron_boek
+urn:aibok:R5,AI Architect,3.7,Sustainable AI Lead,Technical,STPL;ARCH;SUST,deels,bron_boek
+urn:aibok:R6,AI Risicomanager,5.3,AI Risk Manager,Risk Management,BURM,equivalent,bron_boek
+urn:aibok:R7,AI Governance Lead,5.1,AI Governance Officer,Governance; Policy,GOVN,equivalent,bron_boek
+urn:aibok:R8,AI Kennismanager,1.2,Data Curation Lead,Technical,KNOW;IRMG,deels,bron_boek
+urn:aibok:R9,AI Engineer,2.3,AI Engineer,Technical,MLNG;PROG,equivalent,bron_boek
+urn:aibok:R9,AI Engineer,2.4,AI Application Developer,Technical,MLNG;PROG,equivalent,bron_boek
+urn:aibok:R10,AI Interactieontwerper,2.2,AI Product Designer,Product,HCEV;USEV,equivalent,bron_boek
+urn:aibok:R10,AI Interactieontwerper,3.8,Human-AI Interaction Lead,Product,HCEV;USEV,deels,bron_boek
+urn:aibok:R11,AI Operations Engineer,2.8,MLOps Engineer,Technical,DEPL;ITOP,equivalent,bron_boek
+urn:aibok:R11,AI Operations Engineer,2.7,AI Deployment Engineer,Technical,DEPL;ITOP,equivalent,bron_boek
+urn:aibok:R11,AI Operations Engineer,2.9,AI Reliability Engineer,Technical,DEPL;ITOP,equivalent,bron_boek
+urn:aibok:R11,AI Operations Engineer,2.10,AI Observability & Monitoring Specialist,Technical,DEPL;ITOP,equivalent,bron_boek
+urn:aibok:R12,AI Kwaliteitsanalist,2.6,AI Quality & Evaluation Specialist,Technical; Assurance,TEST;NFTS,equivalent,bron_boek
+urn:aibok:R12,AI Kwaliteitsanalist,3.5,AI Safety Specialist,Technical; Assurance,TEST;NFTS,deels,bron_boek
+urn:aibok:R13,AI Auditor,5.4,AI Auditor,Assurance,AUDT,equivalent,bron_boek
+urn:aibok:R14,AI Systeembeheerder,2.12,AI Platform Engineer (alternatieve titel AI Systems Administrator),Technical,ITOP;USUP;IAMT,equivalent,bron_boek
+urn:aibok:R14,AI Systeembeheerder,3.2,AI Service Support Specialist,Technical,ITOP;USUP;IAMT,equivalent,bron_boek
+urn:aibok:R14,AI Systeembeheerder,2.11,AI Incident Response & Reporting Lead,Technical,ITOP;USUP;IAMT,deels,bron_boek
+urn:aibok:R15,AI Trainer/Annotator,1.5,AI Data Trainer,Technical,ANCC;DATM,equivalent,bron_boek
+urn:aibok:R16,AI Domeinexpert,1.6,AI Business Analyst,Product,BUSA;TECH,deels,bron_boek
+urn:aibok:R17,AI Changemanager,4.1,AI Transformation Lead,geen eigen categorie,CIPM;OCEN,equivalent,bron_boek
+urn:aibok:R18,AI Agent-gouverneur,3.8,Human-AI Interaction Lead,Risk Management; Technical,GOVN;BURM;IAMT,raakvlak,bron_boek
+urn:aibok:R18,AI Agent-gouverneur,2.11,AI Incident Response & Reporting Lead,Risk Management; Technical,GOVN;BURM;IAMT,raakvlak,bron_boek
+urn:aibok:R19,AI Compliance Officer,5.2,AI Compliance Officer,Legal; Policy,PEDP;GOVN,equivalent,bron_boek
+urn:aibok:R19,AI Compliance Officer,2.11,AI Incident Response & Reporting Lead,Legal; Policy,PEDP;GOVN,deels,bron_boek
+urn:aibok:R20,AI Geletterdheidsfunctionaris,3.3,AI Educator (alternatieve titel AI Literacy & Training Specialist),Governance,ETMG;LEDA;TMCR,equivalent,bron_boek
+urn:aibok:R21,AI-Ambassadeur,3.4,AI Advisor (alternatieve titel AI Adoption Specialist),geen eigen categorie,OCEN;ETDL,deels,bron_boek
+urn:aibok:R22,AI-Specialist Prompting en Agents,2.3,"AI Engineer (alt. titels Prompt Engineer, Agentic AI Engineer, AI Agent Developer)",Technical,PROG;TEST,deels,bron_boek
+urn:aibok:R22,AI-Specialist Prompting en Agents,2.4,AI Application Developer,Technical,PROG;TEST,deels,bron_boek
+urn:aibok:R22,AI-Specialist Prompting en Agents,2.6,AI Quality & Evaluation Specialist (prompt-evaluatie),Technical,PROG;TEST,deels,bron_boek
+,"CISO-organisatie (extern, Module 2 §2.1)",3.1,AI Security Specialist,Executive: horizontal leaders,SCTY;THIN,equivalent,bron_boek
+,,1.1,Data Scientist,,,geen AI-BOK-rol,te_verifieren
+,,1.3,Data Analyst,,,geen AI-BOK-rol,te_verifieren
+,,1.4,Data Engineer,,,geen AI-BOK-rol,te_verifieren
+,,2.5,AI Researcher,,,geen AI-BOK-rol,te_verifieren
+,,4.3,AI Tech Lead,,,geen AI-BOK-rol,te_verifieren
+,,4.6,AI Operations Manager,,,geen AI-BOK-rol,te_verifieren
+,,4.7,AI Project Manager,,,geen AI-BOK-rol,te_verifieren
