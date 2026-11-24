@@ -1,4 +1,4 @@
-# AI-BOK Core 1.5
+# AI-BOK Core 1.6
 
 Open data export of the AI Body of Knowledge (www.ai-bok.nl): 103 concepts with stable identifiers and 124 RACI assignments.
 

@@ -10,11 +10,11 @@
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": [
     {
-     "@value": "AI Body of Knowledge 1.5",
+     "@value": "AI Body of Knowledge 1.6",
      "@language": "en"
     }
    ],
-   "dct:hasVersion": "1.5",
+   "dct:hasVersion": "1.6",
    "dct:license": "https://creativecommons.org/licenses/by/4.0/",
    "dct:publisher": "AI-BOK (www.ai-bok.nl)"
   },
@@ -159,10 +159,7 @@
      "@id": "urn:aibok:R4"
     },
     {
-     "@id": "urn:aibok:R6"
-    },
-    {
-     "@id": "urn:aibok:R7"
+     "@id": "urn:aibok:R9"
     }
    ],
    "aibok:primaryPhase": [
@@ -220,7 +217,7 @@
      "@id": "urn:aibok:R8"
     },
     {
-     "@id": "urn:aibok:R9"
+     "@id": "urn:aibok:R15"
     },
     {
      "@id": "urn:aibok:R16"
@@ -257,13 +254,10 @@
    },
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R6"
+     "@id": "urn:aibok:R9"
     },
     {
-     "@id": "urn:aibok:R7"
-    },
-    {
-     "@id": "urn:aibok:R10"
+     "@id": "urn:aibok:R12"
     }
    ],
    "aibok:primaryPhase": [
@@ -300,7 +294,7 @@
    },
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R11"
+     "@id": "urn:aibok:R10"
     }
    ],
    "aibok:primaryPhase": [
@@ -337,10 +331,10 @@
    },
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R12"
+     "@id": "urn:aibok:R11"
     },
     {
-     "@id": "urn:aibok:R13"
+     "@id": "urn:aibok:R18"
     }
    ],
    "aibok:primaryPhase": [
@@ -380,7 +374,7 @@
    },
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R14"
+     "@id": "urn:aibok:R6"
     }
    ],
    "aibok:primaryPhase": [
@@ -423,7 +417,7 @@
    },
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R15"
+     "@id": "urn:aibok:R19"
     }
    ],
    "aibok:primaryPhase": [
@@ -1567,13 +1561,13 @@
      "@id": "urn:aibok:R5"
     },
     {
-     "@id": "urn:aibok:R14"
-    },
-    {
-     "@id": "urn:aibok:R15"
+     "@id": "urn:aibok:R6"
     },
     {
      "@id": "urn:aibok:R19"
+    },
+    {
+     "@id": "urn:aibok:R13"
     }
    ],
    "aibok:status": "active"
@@ -1631,7 +1625,7 @@
    },
    "aibok:memberRole": [
     {
-     "@id": "urn:aibok:R14"
+     "@id": "urn:aibok:R6"
     }
    ],
    "aibok:status": "active"
@@ -1743,7 +1737,7 @@
      "@id": "urn:aibok:R5"
     },
     {
-     "@id": "urn:aibok:R11"
+     "@id": "urn:aibok:R10"
     }
    ],
    "aibok:status": "active"
@@ -1779,7 +1773,7 @@
      "@id": "urn:aibok:R8"
     },
     {
-     "@id": "urn:aibok:R9"
+     "@id": "urn:aibok:R15"
     },
     {
      "@id": "urn:aibok:R16"
@@ -1815,10 +1809,7 @@
    ],
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R6"
-    },
-    {
-     "@id": "urn:aibok:R7"
+     "@id": "urn:aibok:R9"
     }
    ],
    "aibok:status": "active"
@@ -1860,16 +1851,16 @@
    ],
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R7"
+     "@id": "urn:aibok:R9"
     },
     {
-     "@id": "urn:aibok:R10"
+     "@id": "urn:aibok:R12"
     },
     {
-     "@id": "urn:aibok:R14"
+     "@id": "urn:aibok:R6"
     },
     {
-     "@id": "urn:aibok:R15"
+     "@id": "urn:aibok:R19"
     }
    ],
    "aibok:status": "active"
@@ -1905,10 +1896,10 @@
    ],
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R12"
+     "@id": "urn:aibok:R11"
     },
     {
-     "@id": "urn:aibok:R13"
+     "@id": "urn:aibok:R18"
     }
    ],
    "aibok:status": "active"
@@ -1947,10 +1938,10 @@
    ],
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R12"
+     "@id": "urn:aibok:R11"
     },
     {
-     "@id": "urn:aibok:R13"
+     "@id": "urn:aibok:R18"
     }
    ],
    "aibok:status": "active"
@@ -1986,10 +1977,10 @@
    ],
    "aibok:primaryRole": [
     {
-     "@id": "urn:aibok:R6"
+     "@id": "urn:aibok:R9"
     },
     {
-     "@id": "urn:aibok:R12"
+     "@id": "urn:aibok:R11"
     }
    ],
    "aibok:status": "active"
@@ -4266,7 +4257,7 @@
    ],
    "aibok:ownedBy": [
     {
-     "@id": "urn:aibok:R7"
+     "@id": "urn:aibok:R9"
     }
    ],
    "aibok:status": "active"
@@ -4326,7 +4317,7 @@
    ],
    "aibok:ownedBy": [
     {
-     "@id": "urn:aibok:R9"
+     "@id": "urn:aibok:R22"
     }
    ],
    "aibok:status": "active"
@@ -4356,7 +4347,7 @@
    ],
    "aibok:ownedBy": [
     {
-     "@id": "urn:aibok:R11"
+     "@id": "urn:aibok:R10"
     }
    ],
    "aibok:status": "active"
@@ -4386,7 +4377,7 @@
    ],
    "aibok:ownedBy": [
     {
-     "@id": "urn:aibok:R14"
+     "@id": "urn:aibok:R6"
     }
    ],
    "aibok:status": "active"
