@@ -10,11 +10,11 @@
    "@type": "skos:ConceptScheme",
    "skos:prefLabel": [
     {
-     "@value": "AI Body of Knowledge 1.6",
+     "@value": "AI Body of Knowledge 2.0",
      "@language": "en"
     }
    ],
-   "dct:hasVersion": "1.6",
+   "dct:hasVersion": "2.0",
    "dct:license": "https://creativecommons.org/licenses/by/4.0/",
    "dct:publisher": "AI-BOK (www.ai-bok.nl)"
   },
